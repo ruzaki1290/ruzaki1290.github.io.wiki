@@ -1,0 +1,1 @@
+This is a Home page of ruzaki1290.github.io wiki.
