@@ -1,0 +1,1 @@
+&copy; 2024 Zakirov Digital Solutions Inc
