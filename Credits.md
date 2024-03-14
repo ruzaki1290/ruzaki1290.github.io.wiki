@@ -6,4 +6,4 @@ This project was made solely by ruzaki1290, but it would never come into light, 
 
 - Special thanks to [Cotes Chung](https://github.com/cotes2020) for providing [chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) theme, on which this project's website was built on.
 
-- The author also expresses his gratitude to [Michael Lewis](https://github.com/dakuma) for providing the author with necessary skills and knowledge to build this project.
+- The author also expresses his gratitude to [Michael Lewis](https://github.com/dakuma) for providing the author with necessary skills and knowledge to build this project.  
